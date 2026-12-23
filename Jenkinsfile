@@ -27,15 +27,5 @@ pipeline {
                 sh 'mvn package'
             }
         }
-        stage('Build Docker Image') {
-            steps {
-                sh 'docker build -t java-project:v3 .'
-            }
-        }
-        stage('Container') {
-            steps {
-                sh 'docker run -itd --name onlinebbokstore -p 9187:8080 java-project:v3'
-            }
-        }
     }
 }
