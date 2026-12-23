@@ -4,8 +4,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                checkout scmGit(branches: [[name: '*/master']], extensions: [], userRemoteConfigs: [[credentialsId: 'github', url: 'https://github.com/karthikmallipudi9187/onlinebookstore.git']])
-            }
+checkout scmGit(branches: [[name: '*/master']], extensions: [], userRemoteConfigs: [[credentialsId: '201d8c7c-3815-4475-9dfe-c567af4be8e9', url: 'https://github.com/phanibabu363/onlinebookstore.git']])            }
         }
         stage('Validate') {
             steps {
